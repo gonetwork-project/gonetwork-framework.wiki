@@ -8,4 +8,9 @@ node  test/channel_manual_test.js
 
 copy and paste web output into attached geth node
 
+Setup REMIX:
+$NO HumanStandardToken: 0x9c1af2395beb97375eaee816e355863ec925bc2e
+$GOT HumanStandardToken: 0x185ee0970d2c43e3350f3e2b0ac596a2d781b206
+NettingChannelContract: 0x8bf6a4702d37b7055bc5495ac302fe77dae5243b
+ChannelManagerContract: 0x05e1b1806579881cfd417e1716f23b1900568346
 Feast
