@@ -3,7 +3,8 @@ Cd demo/
 node blockchain-console.js —generate
 -will output v3_wallet.json
 
-find your eth dresss in the wallet.json file and Go to ropsten faucet and get 1 etc
+find your eth dresss in the wallet.json file and Go to ropsten faucet and get 1 eth
+http://faucet.ropsten.be:3001/
 
 node blockchain-console.js
 
